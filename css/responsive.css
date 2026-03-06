@@ -1,0 +1,1145 @@
+/* ============================================
+   FIGURES GLOBAL - RESPONSIVE CSS
+   Range: 1440px → 480px
+   ============================================ */
+
+/* ── 1280px ── */
+@media (max-width: 1440px) {
+    .footer-top-right-side-duplicate {
+        display: none;
+    }
+
+}
+
+@media (max-width: 1280px) {
+    .container-main {
+        padding: 0 32px;
+    }
+
+    .content-1 h1 {
+        font-size: 54px;
+    }
+
+    .content-2-text h1 {
+        font-size: 48px;
+    }
+
+    .left-content span {
+        font-size: 36px;
+    }
+
+    .content-3-top-1,
+    .content-3-box-1 {
+        width: 560px;
+    }
+
+    .inner-box-1 img {
+        width: 260px;
+    }
+
+    .content-3-bottom {
+        width: 560px;
+    }
+
+
+
+    .content-3-right h2 {
+        font-size: 36px;
+    }
+
+    .financial-info-content {
+        padding: 80px 60px;
+    }
+
+    .financial-info-left h5 {
+        font-size: 36px;
+        padding-right: 60px;
+    }
+
+    .financial-info-right-btn {
+        padding: 80px 0 80px 80px;
+    }
+
+    .booking-info-box {
+        padding: 80px 60px;
+    }
+
+    .booking-info-box-left h2 {
+        font-size: 44px;
+    }
+
+    .common-point-left h3 {
+        font-size: 36px;
+        width: auto;
+    }
+
+    .common-point-right {
+        margin-left: 80px;
+    }
+
+    .booking-info-box-right {
+        display: block;
+    }
+
+    .booking-info-box-right-form-container {
+        display: block;
+    }
+
+    .footer-top-right-side-duplicate {
+        display: none;
+    }
+}
+
+/* ── 1024px ── */
+@media (max-width: 1024px) {
+    .container-main {
+        padding: 0 24px;
+    }
+
+    /* Header */
+    .header ul li a,
+    .nav-menu li a {
+        font-size: 15px;
+    }
+
+    .header ul,
+    .nav-menu {
+        gap: 20px;
+    }
+
+    /* Hero */
+    .content-1 {
+        height: auto;
+        padding: 60px 40px;
+    }
+
+    .content-1 h1 {
+        font-size: 44px;
+    }
+
+    .content-1 span {
+        font-size: 16px;
+    }
+
+    /* The Shift */
+    .content-2-text h1 {
+        font-size: 42px;
+    }
+
+    .two-part {
+        gap: 40px;
+    }
+
+    .left-content {
+        padding: 30px 40px 30px 0;
+    }
+
+    .left-content span {
+        font-size: 30px;
+    }
+
+    /* Content-3 section */
+    .content-3-1 {
+        flex-direction: column;
+        padding-top: 50px;
+    }
+
+    .content-3-left {
+        width: 100%;
+        height: auto;
+    }
+
+    .content-3-top-1,
+    .content-3-box-1,
+    .content-3-bottom {
+        width: 100%;
+    }
+
+
+
+    .inner-box-1 span {
+        display: inline;
+        font-size: 18px;
+    }
+
+    .rev {
+        margin: 16px 0 0 0;
+    }
+
+    .content-3-2 {
+        flex-direction: column;
+    }
+
+    .content-3-left {
+        width: 100%;
+    }
+
+    .content-3-bg-img img {
+        display: none;
+    }
+
+    .content-3-info {
+        padding-left: 0;
+        padding-top: 30px;
+    }
+
+    /* Services */
+    .content-services-cards {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .services-card:last-child {
+        grid-column: 1 / -1;
+
+        margin: 0 auto;
+    }
+
+    /* Financial section */
+    .content-financial {
+        height: auto;
+    }
+
+    .financial-image {
+        height: 600px;
+    }
+
+    .financial-info-content {
+        flex-direction: column;
+        padding: 60px 40px;
+        gap: 40px;
+    }
+
+    .financial-info-left h5 {
+        font-size: 32px;
+        padding-right: 0;
+    }
+
+    .financial-info-right-btn {
+        padding: 0;
+    }
+
+    .financial-info-right-btn a {
+        width: 280px;
+    }
+
+    /* Common point */
+    .common-point-content {
+        height: auto;
+    }
+
+    .common-point-flex {
+        flex-direction: column;
+        gap: 30px;
+        align-items: center;
+    }
+
+    .common-point-left {
+        width: 100%;
+    }
+
+    .common-point-left h3 {
+        width: 100%;
+    }
+
+    .common-point-left span {
+        width: 100%;
+    }
+
+    .common-point-right {
+        margin-left: 0;
+    }
+
+    /* Booking / CFO section */
+    .your-cfo-main {
+        height: auto;
+    }
+
+    .your-cfo-bg-image {
+        height: 100%;
+        min-height: 700px;
+    }
+
+    .booking-info {
+        position: relative;
+    }
+
+    .booking-info-box {
+        position: relative;
+        flex-direction: column;
+        padding: 60px 40px;
+        gap: 50px;
+        top: auto;
+        left: auto;
+        right: auto;
+        bottom: auto;
+    }
+
+    .booking-info-box-left {
+        width: 100%;
+        padding-right: 0;
+    }
+
+    .booking-info-box-left h2 {
+        font-size: 40px;
+    }
+
+    .booking-info-box-founder {
+        width: 100%;
+        height: auto;
+    }
+
+    .booking-info-box-right {
+     
+        display: block;
+    }
+    
+    .booking-info-box-right-form-container {
+        width: 80%;
+        display: block;
+    }
+
+    /* Footer */
+    footer {
+        height: auto;
+        padding: 40px 0;
+    }
+
+    .footer-middle {
+        flex-direction: column;
+    }
+
+    .footer-middle-left-side {
+        width: 100%;
+        height: auto;
+    }
+
+    .footer-middle-right-side {
+        width: 100%;
+        height: auto;
+        flex-wrap: wrap;
+        margin-top: 30px;
+    }
+
+    .footer-middle-right-side-services-links {
+        width: auto;
+        min-width: 150px;
+        height: auto;
+    }
+
+    .founders h2 {
+        font-size: 44px;
+    }
+
+    .footer-top-right-side-duplicate {
+        display: none;
+    }
+}
+
+/* ── 768px ── */
+@media (max-width: 768px) {
+
+    /* Header – show hamburger */
+    .hamburger {
+        display: flex;
+    }
+
+    .btn-contact {
+        display: none;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 75%;
+        max-width: 320px;
+        height: 100vh;
+        background: #ffffff;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 80px 32px 40px;
+        gap: 28px;
+        transition: right 0.35s ease;
+        z-index: 1000;
+        box-shadow: -4px 0 30px rgba(0, 0, 0, 0.15);
+    }
+
+    .nav-menu.open {
+        right: 0;
+    }
+
+    .nav-overlay {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.4);
+        z-index: 999;
+    }
+
+    .nav-overlay.active {
+        display: block;
+    }
+
+
+    /* Hero */
+    .content-1 {
+        padding: 50px 28px;
+        border-radius: 14px;
+    }
+
+    .content-1 h1 {
+        font-size: 34px;
+    }
+
+    .content-1 h1 br {
+        display: none;
+    }
+
+    .content-1 span {
+        font-size: 14px;
+    }
+
+    .content-1 span br {
+        display: none;
+    }
+
+    .btns {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .btn-talk,
+    .btn-explore {
+        width: 100%;
+        max-width: 280px;
+    }
+
+
+    /* Logo strip */
+    /* .loop-logos {
+        gap: 50px;
+        margin-top: 50px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .logos-wrapper {
+        margin-bottom: 50px;
+    } */
+
+
+    /* The Shift section */
+    .content-2 {
+        gap: 40px;
+    }
+
+    .content-2-text h1 {
+        font-size: 34px;
+    }
+
+    .content-2-text span {
+        font-size: 16px;
+    }
+
+
+    /* Two column layout → stack */
+    .two-part {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .left {
+        order: 1;
+    }
+
+    .right {
+        order: 2;
+        width: 100%;
+    }
+
+    .left-content {
+        padding: 0;
+    }
+
+    .left-content span {
+        font-size: 28px;
+        line-height: 1.2;
+    }
+
+    .left-bottom span {
+        font-size: 14px;
+    }
+
+    .right img {
+        width: 100%;
+        border-radius: 20px;
+    }
+
+    .right span {
+        font-size: 14px;
+        bottom: 16px;
+        left: 16px;
+        right: 16px;
+    }
+
+    /* Services */
+    .content-services-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .services-card:last-child {
+        max-width: 100%;
+    }
+
+    .business h2 {
+        font-size: 32px;
+    }
+
+    /* Financial */
+    .financial-image {
+        height: 700px;
+    }
+
+    .financial-info-content {
+        padding: 50px 28px;
+    }
+
+    .financial-info-left h5 {
+        font-size: 28px;
+    }
+
+    .financial-para {
+        font-size: 16px;
+    }
+
+
+    /* Who we work with */
+    .founders h2 {
+        font-size: 36px;
+        margin-bottom: 14px;
+    }
+
+    .founders p {
+        font-size: 14px;
+    }
+
+    .slider-main {
+        padding-top: 0px;
+    }
+
+    /* Common point */
+    .common-point-content {
+        border-radius: 20px;
+        padding: 30px 24px;
+    }
+
+    .common-point-left h3 {
+        font-size: 28px;
+        margin-top: 16px;
+        margin-bottom: 16px;
+    }
+
+    .common-point-left span {
+        font-size: 16px;
+    }
+
+    .common-point-right-btn a {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    /* Clients */
+    .our-clients-content h2 {
+        font-size: 36px;
+    }
+
+    .our-clients-content p {
+        font-size: 16px;
+    }
+
+    .our-clients-content {
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+
+    /* Booking */
+    .your-cfo-main {
+        height: auto;
+    }
+
+    .your-cfo-bg-image {
+        height: auto;
+    }
+
+    .booking-info-box {
+        position: relative;
+        flex-direction: column;
+        padding: 60px 24px;
+        gap: 40px;
+    }
+
+    .booking-info-box-left {
+        width: 100%;
+        padding-right: 0;
+    }
+
+    .booking-info-box-left h2 {
+        font-size: 34px;
+    }
+
+    .booking-info-box-founder {
+        width: 100%;
+        height: auto;
+    }
+
+    .booking-info-box-right {
+        width: 50%;
+        padding: 30px 20px;
+    }
+
+    .booking-info-box-right-form-container {
+        width: 100%;
+        height: auto;
+        padding: 0;
+    }
+
+
+
+    /* Footer */
+    .footer {
+        padding: 40px 0;
+    }
+
+    .footer-top-logo-left-side {
+        align-self: center;
+        width: 30%;
+    }
+
+    /* top section */
+    .footer-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .footer-top-right-side {
+        display: none;
+    }
+
+    .footer-top-right-side-duplicate {
+        display: block;
+    }
+
+    .footer-top-right-side-duplicate p {
+        color: rgba(255, 255, 255, 1);
+    }
+
+    .footer-top-social-links {
+        justify-content: flex-start;
+    }
+
+    .footer-top-right-side p {
+        text-align: left;
+        font-size: 14px;
+    }
+
+    .footer-middle {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer-middle-left-side {
+        width: 100%;
+    }
+
+    .footer-middle-right-side {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+        width: 100%;
+    }
+
+    .footer-middle-right-side-services-links {
+        width: 100%;
+    }
+
+    .footer-middle-right-side-services-links h3 {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .footer-middle-right-side-services-links p {
+        font-size: 14px;
+        margin-bottom: 8px;
+    }
+
+    .footer-top-social-links {
+        justify-content: flex-start;
+        gap: 14px;
+        margin-top: 6px;
+    }
+
+    .footer-middle-flag-img {
+        margin-top: 15px;
+    }
+
+    .footer-middle-flag-img img {
+        width: 40px;
+        height: 28px;
+    }
+
+    .footer-bottom {
+        margin-top: 25px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+}
+
+
+
+/* ── 600px ── */
+@media (max-width: 600px) {
+    .container-main {
+        padding: 0 16px;
+    }
+
+    /* Header */
+    .logo-left img {
+        width: 120px;
+    }
+
+    /* Hero */
+    .content-1 h1 {
+        font-size: 28px;
+    }
+
+    /* The Shift */
+    .content-2-text h1 {
+        font-size: 28px;
+    }
+
+    .founder-p {
+        font-size: 16px;
+    }
+
+    /* Content-3 boxes */
+    .content-3-box-1 {
+
+        display: flex;
+        flex-direction: row;
+    }
+
+    .inner-box-1 span {
+        font-size: 12px;
+    }
+
+    .inner-box-1,
+    .inner-box-2 {
+        width: 100%;
+        height: 200px;
+    }
+
+
+
+    .inner-box-2 span {
+        font-size: 16px;
+    }
+
+    .content-3-right h2 {
+        font-size: 28px;
+    }
+
+    /* Services */
+    .business h2 {
+        font-size: 26px;
+    }
+
+    .business p {
+        font-size: 15px;
+    }
+
+    /* Financial */
+    .financial-info-left h5 {
+        font-size: 24px;
+    }
+
+    /* Founders/Who we work with */
+    .founders h2 {
+        font-size: 28px;
+    }
+
+    .founders p {
+        font-size: 15px;
+    }
+
+    /* Common point */
+    .common-point-left h3 {
+        font-size: 24px;
+    }
+
+    .common-point-left span {
+        font-size: 15px;
+    }
+
+    /* Clients */
+    .our-clients-content h2 {
+        font-size: 28px;
+    }
+
+    .our-clients-slider-card {
+        height: auto;
+    }
+
+    /* CFO Booking */
+    .booking-info-box-left h2 {
+        font-size: 26px;
+    }
+
+    .booking-info-box-founder p {
+        font-size: 16px;
+    }
+
+    .booking-info-box-right {
+        width: 100%;
+    }
+
+    .booking-info-box-right-form-container {
+        width: 100%;
+    }
+
+    /* Footer */
+    .footer-middle-right-side {
+        flex-wrap: wrap;
+        gap: 24px;
+    }
+
+    .footer-middle-right-side-services-links {
+        width: 45%;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+        line-height: 18px;
+    }
+}
+
+/* ── 480px ── */
+@media (max-width: 480px) {
+    .container-main {
+        padding: 0 14px;
+    }
+
+    /* Header */
+    .header {
+        padding: 16px 0;
+    }
+
+    .logo-left img {
+        width: 100px;
+    }
+
+    /* Hero */
+    .grow-your-business-main {
+        padding: 16px 0;
+    }
+
+    .content-1 {
+        padding: 36px 18px;
+        border-radius: 12px;
+        height: auto;
+    }
+
+    .content-1 h1 {
+        font-size: 24px;
+        margin-bottom: 16px;
+    }
+
+    .content-1 span {
+        font-size: 13px;
+        margin-bottom: 28px;
+    }
+
+    .btn-talk,
+    .btn-explore {
+        font-size: 14px;
+        padding: 12px 22px;
+    }
+
+    /* Logos */
+    /* .loop-logos {
+        gap: 36px;
+        margin-top: 36px;
+    }
+
+    .loop-logos img {
+        height: 32px;
+    }
+
+    .logos-wrapper {
+        margin-bottom: 36px;
+    } */
+
+    /* The Shift */
+    .content-2 {
+        gap: 28px;
+        padding: 36px 0;
+    }
+
+    .content-2-text h1 {
+        font-size: 24px;
+    }
+
+    .content-2-text span {
+        font-size: 14px;
+    }
+
+    .left-content span {
+        font-size: 22px;
+    }
+
+    .left-bottom span {
+        font-size: 14px;
+    }
+
+    .right span {
+        font-size: 12px;
+    }
+
+    /* Content-3 */
+    .content-3-1 {
+        padding-top: 30px;
+    }
+
+    .content-3-right h2 {
+        font-size: 22px;
+    }
+
+    .content-3-right {
+        padding: 24px 0 0 0;
+    }
+
+    .rev {
+        font-size: 14px;
+    }
+
+    .loop-info-1,
+    .loop-info-2,
+    .loop-info-3 {
+        padding: 16px 12px;
+        gap: 12px;
+    }
+
+    .loop-growth h4,
+    .loop-stuck h4,
+    .loop-profitable h4 {
+        font-size: 15px;
+    }
+
+    /* Services */
+    .content-services {
+        padding: 50px 0;
+    }
+
+    .business h2 {
+        font-size: 22px;
+    }
+
+    .services-card img {
+        height: 200px;
+        padding: 16px 16px 12px 16px;
+    }
+
+    .services-card-content h3 {
+        font-size: 20px;
+    }
+
+    .services-card-content h4 {
+        font-size: 14px;
+    }
+
+    .services-card-content p {
+        font-size: 14px;
+        padding-top: 20px;
+    }
+
+    /* Financial */
+    .financial-image {
+        height: 600px;
+    }
+
+    .financial-info-content {
+        padding: 36px 14px;
+        gap: 24px;
+    }
+
+    .financial-dot-text {
+        width: 220px;
+        font-size: 11px;
+    }
+
+    .financial-info-left h5 {
+        font-size: 20px;
+        padding-top: 16px;
+    }
+
+    .financial-para {
+        font-size: 14px;
+        padding-top: 16px;
+    }
+
+    .financial-info-right-btn a {
+        width: 240px;
+        font-size: 14px;
+    }
+
+    /* Text strip */
+    .text-wrapper {
+        margin-top: 40px;
+    }
+
+    .loop-text p {
+        font-size: 15px;
+    }
+
+    /* Who we work with */
+    .founders {
+        margin-top: 40px;
+    }
+
+    .founders h2 {
+        font-size: 24px;
+    }
+
+
+    .slider-card {
+        padding: 20px 16px;
+    }
+
+    /* Common point */
+    .common-point-content {
+        padding: 24px 16px;
+        border-radius: 16px;
+    }
+
+    .common-point-left h3 {
+        font-size: 20px;
+        margin-top: 12px;
+        margin-bottom: 12px;
+    }
+
+    .common-point-left span {
+        font-size: 14px;
+    }
+
+    .common-point-right-btn a {
+        width: 220px;
+        font-size: 14px;
+        padding: 12px 20px;
+    }
+
+    /* Clients */
+    .our-clients-content {
+        margin-top: 24px;
+        margin-bottom: 24px;
+    }
+
+    .our-clients-content h2 {
+        font-size: 24px;
+    }
+
+    .our-clients-content p {
+        font-size: 14px;
+    }
+
+    .our-clients-slider-card {
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    .our-clients-slider-card-content p {
+        font-size: 14px;
+    }
+
+    /* CFO Booking */
+    .booking-info-box {
+        padding: 36px 14px;
+        gap: 36px;
+    }
+
+    .booking-info-box-left h2 {
+        font-size: 24px;
+    }
+
+    .booking-info-box-left p {
+        font-size: 14px;
+        margin-bottom: 24px;
+    }
+
+    .booking-info-details span {
+        font-size: 14px;
+    }
+
+    .booking-info-box-founder p {
+        font-size: 14px;
+    }
+
+    .booking-info-box-right {
+        width: 100%;
+    }
+
+    label {
+        font-size: 14px;
+    }
+
+    input,
+    select,
+    textarea {
+        font-size: 13px;
+    }
+
+    .cta-btn {
+        font-size: 15px;
+        padding: 12px;
+    }
+
+    /* Footer */
+    footer {
+        padding: 30px 0;
+    }
+
+    .footer-top-logo-left-side {
+        width: 120px;
+    }
+
+    .footer-top-right-side p {
+        text-align: left;
+        font-size: 14px;
+    }
+
+
+    .footer-middle-right-side {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-middle-right-side-services-links {
+        width: 100%;
+    }
+
+    .footer-middle-right-side-services-links h3 {
+        font-size: 18px;
+    }
+
+    .footer-middle-right-side-services-links p {
+        font-size: 14px;
+    }
+
+    .footer-bottom p {
+        font-size: 11px;
+        line-height: 17px;
+    }
+}
